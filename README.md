@@ -1,8 +1,8 @@
 # btc-race-24h-20261201-1800 — Gate-Stepped Trend Bot
 
-[![make.fun](https://img.shields.io/badge/make.fun-btc--race--24h--20261201--1800-blue)](https://make.fun)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![runtime](https://img.shields.io/badge/runtime-Node%2022%20main.ts-informational)](main.ts)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/egisiqotuje08/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/egisiqotuje08/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 A bot that trades Coinbase Wrapped BTC (cbBTC) against USDC, minute by
 minute, for the make.fun competition `btc-race-24h-20261201-1800`
@@ -38,6 +38,8 @@ population stdev of the last 120 one-minute returns in bps.
   sell on the first holding bar after it fills — the race guardrail
   (≥ 1 trade) at an expected cost of a few cents. Rejected filler
   orders retry while a fill is still possible.
+
+Note: patience is the position here — staying flat through chop preserves capital for the one trend leg that actually pays the round-trip cost.
 
 ## Gate-stepping
 
